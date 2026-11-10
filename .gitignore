@@ -2,7 +2,6 @@ __pycache__/
 *.pyc
 .venv/
 venv/
-.env
 backend/staticfiles/
 frontend/node_modules/
 frontend/dist/
@@ -12,3 +11,8 @@ frontend/dist/
 
 k8s/*.env 
 
+Batch 13 Module 15 Assignment.pdf
+
+Agents.md
+config.bat
+node_modules
